@@ -17,7 +17,7 @@
     </button>
     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
       <div class="navbar-nav">
-        <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+        <a class="nav-link active" aria-current="page" href="index.html" id="meuElemento">Home</a>
         <a class="nav-link" href="catalogo.html">Catálogo</a>
         <a class="nav-link" href="sobrenos.html">Sobre</a>
       </div>
@@ -27,13 +27,15 @@
 </header>
 <!-- grid de colunas e card do bootstrap -->
 <body>
+<div class="main">
+<h2 style="text-align: center; padding-top: 20px;">Onde a qualidade encontra o seu estilo.</h2>
 <div class="row" id="card-catalogo">
     <div class="col-sm">
         <div class="card" style="width: 25rem;">
         <img src="lancamentos1.png" class="card-img-top" alt="card1">
         <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Conjunto off white body, saia couro eco e blazer preto.</p>
+            <h5 class="card-title">Look combinado</h5>
+            <p class="card-text">Conjunto off white body, saia e blazer preto.</p>
             <a href="#" class="btn btn-primary" style="background-color: #de9297; border-color: #de9297;">R$ 229,80</a>
         </div>
         </div>       
@@ -42,7 +44,7 @@
         <div class="card" style="width: 25rem;">
         <img src="lancamento4.png" class="card-img-top" alt="card2">
         <div class="card-body">
-            <h5 class="card-title">Card title</h5>
+            <h5 class="card-title">Conjunto novidade</h5>
             <p class="card-text">Conjunto couro eco preto.</p>
             <a href="#" class="btn btn-primary" style="background-color: #de9297;  border-color: #de9297;">R$ 119,90</a>
         </div>
@@ -52,18 +54,56 @@
         <div class="card" style="width: 25rem;">
         <img src="lacamento2.png" class="card-img-top" alt="card3">
         <div class="card-body">
-            <h5 class="card-title">Card title</h5>
+            <h5 class="card-title">Peça exclusiva</h5>
             <p class="card-text">Vestido longo vinho com caimento solto.</p>
             <a href="#" class="btn btn-primary" style="background-color: #de9297;  border-color: #de9297;">R$ 129,90</a>
         </div>
         </div>
   </div>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-</body>
+</div>
+</div>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Tamanho</th>
+      <th scope="col">Busto</th>
+      <th scope="col">Cintura</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>P (34/36)</td>
+      <td>85-90 cm</td>
+      <td>58-78 cm</td>
+    </tr>
+    <tr>
+      <td>M (38/40)</td>
+      <td>95-100 cm</td>
+      <td>64-82 cm</td>
+    </tr>
+    <tr>
+      <td>G (42/44) </td>
+      <td>105 cm</td>
+      <td>68-90 cm</td>
+    </tr>
+  </tbody>
+</table>
 <!-- footer sem bootstrap -->
 <footer>
-  <p>| @ellavestmoda |</p> 
-  <p> ☏ (17) 99782-8506 </p>
-  <p>| Jd. Roseiral-Rua Monte Cassino 377 | SJRP |</p>
+    <p>| @ellavestmoda |</p> 
+    <p> ☏ (17) 99782-8506 </p>
+    <p>| Jd. Roseiral-Rua Monte Cassino 377 | SJRP |</p>
 </footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script>
+$(document).ready(function() {
+  $(".nav-link").click(function() {
+    $(".nav-link").removeClass("active-link");
+    $(this).addClass("active-link");
+  });
+});
+</script>
+</body>
 </html>
+

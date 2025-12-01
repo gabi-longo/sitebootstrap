@@ -9,22 +9,25 @@
 </head>
 <!-- barra de navegacao com bootstrap -->
 <header>
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">Ellavest</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-      <div class="navbar-nav">
-        <a class="nav-link active" aria-current="page" href="#">Home</a>
-        <a class="nav-link" href="catalogo.html">Catálogo</a>
-        <a class="nav-link" href="sobrenos.html">Sobre</a>
+<div class="main">
+<div class="container-carrosel">
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Ellavest</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          <a class="nav-link" href="catalogo.html">Catálogo</a>
+          <a class="nav-link" href="sobrenos.html">Sobre</a>
+        </div>
       </div>
     </div>
-  </div>
+</div>
 </nav>
-</header>
+</header> 
 <!-- carrosel preto bootstrap -->
 <body>
 <div id="carouselExampleDark" class="carousel carousel-dark slide">
@@ -35,13 +38,13 @@
   </div>
   <div class="carousel-inner">
     <div class="carousel-item active" data-bs-interval="10000">
-      <img src="carrosel1.jpeg" class="d-block w-100" alt="canva1">
+      <img src="carrosel1.png" class="d-block w-100" alt="canva1">
     </div>
     <div class="carousel-item" data-bs-interval="2000">
-      <img src="carrosel2.jpeg" class="d-block w-100" alt="canva2">
+      <img src="carrosel2.png" class="d-block w-100" alt="canva2">
     </div>
     <div class="carousel-item">
-      <img src="carrosel3.jpeg" class="d-block w-100" alt="canva3">
+      <img src="carrosel3.png" class="d-block w-100" alt="canva3">
     </div>
   </div>
   <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
@@ -53,10 +56,21 @@
     <span class="visually-hidden">Next</span>
   </button>
 </div>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script>
+// jquery para alterar cor do item do header
+$(document).ready(function() {
+  $(".nav-link").click(function() {
+    $(".nav-link").removeClass("active-link");
+    $(this).addClass("active-link");
+  });
+});
+</script>
 </body>
 <!-- footer sem bootstrap -->
-<footer>
+ <footer>
   <p>| @ellavestmoda |</p> 
   <p> ☏ (17) 99782-8506 </p>
   <p>| Jd. Roseiral-Rua Monte Cassino 377 | SJRP |</p>
