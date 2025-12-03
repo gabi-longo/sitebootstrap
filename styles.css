@@ -53,6 +53,9 @@ footer{
     text-align: center;
     color: white;
 }
-.active-link{
-  color: LightPink !important;
+.active-link {
+  color: #de9297 !important;
+  font-weight: bold;
+  border-bottom: 3px solid #de9297;
 }
+
