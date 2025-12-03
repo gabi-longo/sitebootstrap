@@ -2,6 +2,7 @@ body{
     background-color:#f1cfd1 ;
     margin: 0;
 }
+
 .main {
     flex: 1;
 }
@@ -26,29 +27,7 @@ footer{
     align-items: center;
     display: flex;
 }
-#card-catalogo{
-    padding: 40px 5%;
-    display: flex;
-    flex-wrap: wrap;        
-    justify-content: center;
-    gap: 40px;
-}
-.card{
-    width: 22rem;
-}
-/* responsividade tablet */
-@media (max-width: 992px){
-    .card {
-        width: 18rem;
-    }
-}
-/* responsividade celular */
-@media (max-width: 576px) {
-    .card {
-        width: 100%;     
-        max-width: 350px; 
-    }
-}
+
 #catalogofrase{
     text-align: center;
     color: white;
@@ -59,3 +38,10 @@ footer{
   border-bottom: 3px solid #de9297;
 }
 
+.card img {
+  max-height: 350px;
+}
+
+.card {
+  overflow: hidden;
+}
